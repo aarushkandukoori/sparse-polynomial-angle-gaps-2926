@@ -1,0 +1,14 @@
+{
+  "A_excl": "pi/2",
+  "A_ratio": 1.331,
+  "A_cost01": 22.338,
+  "B_excl": "none",
+  "B_ratio": 9.069,
+  "B_cost01": 1.341,
+  "C_excl": "pi/3, 2pi/3",
+  "C_ratio": 1.178,
+  "D_excl": "none",
+  "D_ratio": 7.726,
+  "max_root_err": 1.482e-14,
+  "unconverged_solves": 0
+}
